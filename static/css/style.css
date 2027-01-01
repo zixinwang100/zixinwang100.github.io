@@ -3008,43 +3008,30 @@ li {
     align-items: center;
     justify-content: space-between;
     flex-wrap: nowrap;
-    gap: 20px;
-    min-height: 80px;
+    gap: 15px;
 }
 
-/* RISS title */
+/* Responsive RISS title */
 #sticky-header .riss-brand {
     display: block;
-    flex-shrink: 0;
     white-space: nowrap;
-    font-size: clamp(11px, 1.15vw, 22px);
+    font-size: clamp(10px, 1vw, 22px);
     font-weight: 500;
     color: #00274C;
     line-height: 1.4;
 }
 
-/* Responsive navigation menu */
+/* Preserve original navigation size */
+#sticky-header .riss-nav {
+    flex-shrink: 0;
+}
+
 #sticky-header .riss-nav > ul {
     display: flex !important;
     flex-wrap: nowrap !important;
-    align-items: center;
-    justify-content: flex-end;
-    gap: clamp(6px, 1vw, 20px);
-    margin: 0 !important;
-    padding: 0 !important;
     white-space: nowrap;
 }
 
-/* Navigation items */
 #sticky-header .riss-nav > ul > li {
     flex-shrink: 0;
-    margin: 0 !important;
-    padding: 0 !important;
-}
-
-/* Navigation links */
-#sticky-header .riss-nav > ul > li > a {
-    font-size: clamp(11px, 1vw, 16px) !important;
-    padding: 0 !important;
-    white-space: nowrap;
 }
