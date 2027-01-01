@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.zixinwang.net/sitemap.xml
+Sitemap: https://zixinwang.net/sitemap.xml
