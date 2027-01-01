@@ -3015,7 +3015,7 @@ li {
 #sticky-header .riss-brand {
     display: block;
     white-space: nowrap;
-    font-size: clamp(10px, 1vw, 22px);
+    font-size: clamp(14px, 1.5vw, 22px);
     font-weight: 500;
     color: #00274C;
     line-height: 1.4;
