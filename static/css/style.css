@@ -78,7 +78,7 @@ Tags: agency, consulting, digital agency, digital marketing, digital marketing a
 }
 
 .sticky .main-btn {
-    background: #CEB888;
+    background: #FFCB05;
 }
 
 
@@ -121,7 +121,7 @@ nav.Design-Studio_menu {
 
 
 .Design-Studio_menu>ul>li>a:hover{
-    color: rgb(19,41,75);
+    color: #00274C;
 }
 
 
@@ -224,7 +224,7 @@ nav.Design-Studio_menu span {
   height: 0;
   left: 0;
   bottom: 0;
-  background-color: #CEB888;
+  background-color: #FFCB05;
   z-index: -1;
   transition: 0.5s;
 }
@@ -280,7 +280,7 @@ nav.Design-Studio_menu span {
 }
 
 ul.sub-menu li a span {
-    background-color: #CEB888;
+    background-color: #FFCB05;
     padding: 5px 10px;
     color: #fff;
     opacity: 1;
@@ -386,8 +386,8 @@ ul.sub-menu li:hover a span{
   display: inline-block;
   font-family: 'Montserrat', sans-serif;
   color: rgb(255, 255, 255);
-  background-color: rgb(19,41,75);
-  border: 2px solid rgb(19,41,75);
+  background-color: #00274C;
+  border: 2px solid #00274C;
   position: relative;
   padding: 15px 40px;
   z-index: 1;
@@ -464,7 +464,7 @@ ul.sub-menu li:hover a span{
 
 .service-single-box {
   text-align: center;
-  background: rgb(19,41,75);
+  background: #00274C;
   padding: 40px 0;
   position: relative;
   transition: .5s;
@@ -597,7 +597,7 @@ ul.sub-menu li:hover a span{
 
 .about-content h5 {
   font-size: 16px;
-  color: rgb(19,41,75);
+  color: #00274C;
   letter-spacing: 4px;
   font-family: 'Montserrat', sans-serif;
 }
@@ -657,7 +657,7 @@ ul.sub-menu li:hover a span{
 
 .portfolio-title h5 {
   font-size: 16px;
-  color: rgb(19,41,75);
+  color: #00274C;
   letter-spacing: 4px;
   font-family: 'Montserrat', sans-serif;
 }
@@ -688,7 +688,7 @@ ul.sub-menu li:hover a span{
   background: rgb(254, 254, 255);
   border-radius: 100%;
   text-align: center;
-  color: rgb(19,41,75);
+  color: #00274C;
   margin-bottom: 40px;
   transition: .5s;
 }
@@ -715,14 +715,14 @@ ul.sub-menu li:hover a span{
   margin: 0 3px;
   margin-bottom: 7px;
   display: inline-block;
-  border: 1px dashed rgb(19,41,75);
-  color: rgb(19,41,75);
+  border: 1px dashed #00274C;
+  color: #00274C;
   font-family: 'Montserrat', sans-serif;
 }
 
 .case_study_menu ul li:hover, .case_study_menu ul li.current_menu_item {
   color: rgb(254, 254, 255);
-  background-color: rgb(19,41,75);
+  background-color: #00274C;
 }
 
 /* case study single box */
@@ -751,7 +751,7 @@ ul.sub-menu li:hover a span{
   left: 0;
   width: 0;
   height: 100%;
-  background-color: rgb(19,41,75);
+  background-color: #00274C;
   opacity: 0.82;
   top: 0;
   content: "";
@@ -864,8 +864,8 @@ ul.sub-menu li:hover a span{
   display: inline-block;
   font-family: 'Montserrat', sans-serif;
   color: rgb(255, 255, 255) !important;
-  background-color: rgb(19,41,75);
-  border: 2px solid rgb(19,41,75);
+  background-color: #00274C;
+  border: 2px solid #00274C;
   position: relative;
   padding: 15px 40px;
   z-index: 1;
@@ -944,7 +944,7 @@ ul.sub-menu li:hover a span{
 	clip-path: polygon(0 1, 0% 100%, 101% 100%);
 	transform: scale(0);
 	transform-origin: bottom left;
-	background-color: rgb(19,41,75);
+	background-color: #00274C;
 	pointer-events: none;
 	transition: .5s;
 	z-index: -1;
@@ -961,7 +961,7 @@ ul.sub-menu li:hover a span{
 	clip-path: polygon(0 1, 101% 0%, 100% 100%);
 	transform: scale(0);
 	transform-origin: top right;
-	background-color: rgb(19,41,75);
+	background-color: #00274C;
 	pointer-events: none;
 	transition: .5s;
 	opacity: .5;
@@ -1019,7 +1019,7 @@ ul.sub-menu li:hover a span{
 
 .team-title h5 {
   font-size: 16px;
-  color: rgb(19,41,75);
+  color: #00274C;
   font-family: 'Montserrat', sans-serif;
   line-height: 1.75;
   z-index: 177;
@@ -1053,7 +1053,7 @@ ul.sub-menu li:hover a span{
   top: 0;
   width: 100%;
   height: 100%;
-  background: rgb(19,41,75);
+  background: #00274C;
   content: "";
   transition: .5s;
   opacity: 0;
@@ -1147,7 +1147,7 @@ ul.sub-menu li:hover a span{
 
 .testimonial-title h5 {
   font-size: 16px;
-  color: rgb(19,41,75);
+  color: #00274C;
   font-family: 'Montserrat', sans-serif;
   line-height: 1.75;
   letter-spacing: 5px;
@@ -1179,7 +1179,7 @@ ul.sub-menu li:hover a span{
   top: 0;
   width: 100%;
   height: 100%;
-  background-color: rgb(19,41,75);
+  background-color: #00274C;
 }
 
 .single-testimonial::after {
@@ -1191,7 +1191,7 @@ ul.sub-menu li:hover a span{
   height: 100%;
   width: 0;
   border-radius: 3px;
-  background-color: rgb(19,41,75);
+  background-color: #00274C;
   transition: .5s;
 }
 
@@ -1209,7 +1209,7 @@ ul.sub-menu li:hover a span{
   top: 20px;
   right: 190px;
   text-align: center;
-  color: rgb(19,41,75);
+  color: #00274C;
   opacity: .5;
 }
 
@@ -1221,7 +1221,7 @@ ul.sub-menu li:hover a span{
   display: inline-block;
   margin-right: 7px;
   transition: .5s;
-  color: rgb(19,41,75);
+  color: #00274C;
 }
 
 .testimonial-disc p {
@@ -1272,7 +1272,7 @@ ul.sub-menu li:hover a span{
 }
 
 .testimonial-section .owl-dot.active {
-  background-color: rgb(19,41,75);
+  background-color: #00274C;
   position: relative;
   z-index: 1;
   margin: 0 9px 0 2px;
@@ -1302,7 +1302,7 @@ ul.sub-menu li:hover a span{
 
 .blog-title h5 {
   font-size: 16px;
-  color: rgb(19,41,75);
+  color: #00274C;
   font-family: 'Montserrat', sans-serif;
   line-height: 1.75;
   letter-spacing: 5px;
@@ -1332,7 +1332,7 @@ ul.sub-menu li:hover a span{
   content: "";
   top: 0;
   left: 0;
-  background-color: rgb(19,41,75);
+  background-color: #00274C;
   width: 0;
   height: 100%;
   z-index: -1;
@@ -1352,7 +1352,7 @@ ul.sub-menu li:hover a span{
 
 .blog-content h5 {
   font-size: 14px;
-  color: rgb(19,41,75);
+  color: #00274C;
   font-family: 'Montserrat', sans-serif;
   line-height: 1.75;
   margin: 25px 0 15px;
@@ -1397,7 +1397,7 @@ ul.sub-menu li:hover a span{
 
 .subscribe-title h5 {
   font-size: 16px;
-  color: rgb(19,41,75);
+  color: #00274C;
   font-family: 'Montserrat', sans-serif;
   line-height: 1.75;
   letter-spacing: 3px;
@@ -1469,8 +1469,8 @@ ul.sub-menu li:hover a span{
   font-weight: 600;
   width: 100%;
   height: 50px;
-  background-color: rgb(19,41,75);
-  border: 2px solid rgb(19,41,75);
+  background-color: #00274C;
+  border: 2px solid #00274C;
   text-transform: capitalize;
   transition: 0.5s;
   font-size: 18px;
@@ -1587,7 +1587,7 @@ ul.sub-menu li:hover a span{
 
 .service-title h5 {
   font-size: 16px;
-  color: rgb(19,41,75);
+  color: #00274C;
   font-family: 'Montserrat', sans-serif;
   line-height: 1.75;
   letter-spacing: 3px;
@@ -1662,7 +1662,7 @@ transition: 0.5s;
 }
 
 .blog-details-meta a:hover {
-  color: rgb(19,41,75);
+  color: #00274C;
 }
 
 .blog-details-inner h3 {
@@ -1693,7 +1693,7 @@ transition: 0.5s;
   height: 35px;
   width: 35px;
   line-height: 35px;
-  color: rgb(19,41,75);
+  color: #00274C;
   border-radius: 100%;
   border: 1px solid;
   text-align: center;
@@ -1702,7 +1702,7 @@ transition: 0.5s;
 
 .blog-details-social-icon ul li a:hover{
   color: rgb(254, 254, 255);
-  background-color: rgb(19,41,75);
+  background-color: #00274C;
 }
 
 .single-blog-box {
@@ -1735,7 +1735,7 @@ transition: 0.5s;
   flex-grow: 1;
   min-width: 3em;
   color: rgb(97, 97, 97);
-  border: 1px solid rgb(19,41,75);
+  border: 1px solid #00274C;
   font-size: inherit;
   font-family: inherit;
   width: 76% !important;
@@ -1755,8 +1755,8 @@ p.blog-submit-button {
 .blog-list-left input[type="submit"] {
   color: rgb(254, 254, 255);
   border-radius: 3px;
-  border: 1px solid rgb(19,41,75);
-  background-color: rgb(19,41,75);
+  border: 1px solid #00274C;
+  background-color: #00274C;
   padding: 9px 25px;
 }
 
@@ -1802,7 +1802,7 @@ p.blog-submit-button {
   top: 0;
   height: 100%;
   width: 0;
-  background-color: rgb(19,41,75);
+  background-color: #00274C;
   transition: .5s;
   border-radius: 4px;
   z-index: -1;
@@ -1886,7 +1886,7 @@ p.blog-submit-button {
 }
 
 .icons span:hover {
-  background: rgb(19,41,75);
+  background: #00274C;
 }
 
 .icons span i {
@@ -1950,7 +1950,7 @@ p.blog-submit-button {
 }
 
 .days li.active::before {
-  background: rgb(19,41,75);
+  background: #00274C;
 }
 
 .days li:not(.active):hover::before {
@@ -1991,7 +1991,7 @@ p.blog-submit-button {
 .portfolio-details-title p {
   font-size: 16px;
   margin: 10px 0 0;
-  color: rgb(19,41,75);
+  color: #00274C;
 }
 
 .portfolio-details-content-text ul li {
@@ -2006,7 +2006,7 @@ p.blog-submit-button {
 }
 .portfolio-details-content-icon a {
   margin: 3px;
-  background: rgb(19,41,75) ;
+  background: #00274C ;
   line-height: 1;
   display: inline-block;
   border-radius: 3px;
@@ -2016,12 +2016,12 @@ p.blog-submit-button {
   line-height:35px;
   text-align:center;
   transition:.5s;
-  border:1px solid rgb(19,41,75);
+  border:1px solid #00274C;
 }
 .portfolio-details-content-icon a:hover {
   background: transparent;
-  border:1px solid rgb(19,41,75);
-  color:rgb(19,41,75);
+  border:1px solid #00274C;
+  color:#00274C;
 }
 .skill-wrapper h6 {
   margin-bottom: 8px;
@@ -2063,7 +2063,7 @@ p.blog-submit-button {
 }
 
 .our-portfolio-title h2:hover{
-  color:rgb(19,41,75);
+  color:#00274C;
 }
 
 .portfolio-detail {
@@ -2272,7 +2272,7 @@ p.blog-submit-button {
 }
 
 .copyright-section {
-    background: #CEB888;
+    background: #FFCB05;
     margin-top: -4px;
     padding: 20px 0 20px;
 }
@@ -2339,7 +2339,7 @@ p.blog-submit-button {
     margin-top: -200px;
     border-radius: 50%;
     text-align: center;
-    background-color:#CEB888;
+    background-color:#FFCB05;
     width: 70px;
     cursor: pointer;
     box-shadow: 0 0 10px rgba(0,0,0,0.05);
@@ -2520,7 +2520,7 @@ p.blog-submit-button {
   top: 0;
   right: 0;
   bottom: 0;
-  background: #CEB888;
+  background: #FFCB05;
   transform: scale(0);
   transition: .5s;
 }
@@ -2597,7 +2597,7 @@ p.blog-submit-button {
 }
 
 .close-side-widget i {
-  color: #CEB888;
+  color: #FFCB05;
   font-size: 28px;
   display: block;
 }
@@ -2636,7 +2636,7 @@ p.blog-submit-button {
 }
 
 .xs-bg-black {
-  background-color: #CEB888;
+  background-color: #FFCB05;
 }
 
 /*html css*/
@@ -2662,7 +2662,7 @@ a.theme-btn.btn-style-two span {
 }
 
 a.theme-btn.btn-style-two i {
-  color: #CEB888;
+  color: #FFCB05;
 }
 
 .contact-info h2 {
@@ -2684,7 +2684,7 @@ ul.list-style-one li {
 ul.list-style-one li span {
   font-size: 20px;
   font-weight: 600;
-  color: #CEB888;
+  color: #FFCB05;
   margin: 0 10px 0 0px;
 }
 
@@ -2705,14 +2705,14 @@ ul.social-box li a {
   line-height: 36px;
   text-align: center;
   background: #fff;
-  color: #CEB888;
+  color: #FFCB05;
   transition: .5s;
   font-size: 18px;
   border-radius: 3px;
 }
 
 ul.social-box li a:hover {
-  background: #CEB888;
+  background: #FFCB05;
   color: #fff;
 }
 
@@ -2748,7 +2748,7 @@ ul.social-box li a:hover {
     border-radius: 50%;
     width: 70px;
     height: 70px;
-    color: #CEB888;
+    color: #FFCB05;
     position: absolute;
     top: 0;
     left: 0;
@@ -2827,25 +2827,25 @@ ul.social-box li a:hover {
       box-shadow: 0.5em 0px 0 0px #fff;
     }
     12% {
-      box-shadow: 0.5em 0.5em 0 0 #CEB888;
+      box-shadow: 0.5em 0.5em 0 0 #FFCB05;
     }
     25% {
       box-shadow: 0 0.5em 0 0px #fff;
     }
     37% {
-      box-shadow: -0.5em 0.5em 0 0 #CEB888;
+      box-shadow: -0.5em 0.5em 0 0 #FFCB05;
     }
     50% {
       box-shadow: -0.5em 0 0 0 #fff;
     }
     62% {
-      box-shadow: -0.5em -0.5em 0 0 #CEB888;
+      box-shadow: -0.5em -0.5em 0 0 #FFCB05;
     }
     75% {
       box-shadow: 0px -0.5em 0 0 #fff;
     }
     87% {
-      box-shadow: 0.5em -0.5em 0 0 #CEB888;
+      box-shadow: 0.5em -0.5em 0 0 #FFCB05;
     }
     100% {
       box-shadow: 0.5em 0px 0 0px #fff;
@@ -2911,7 +2911,7 @@ ul.social-box li a:hover {
     text-align: center;
     line-height: 46px;
     font-size: 18px;
-    color: #CEB888;
+    color: #FFCB05;
     left: 0;
     top: 0;
     height: 46px;
@@ -2958,7 +2958,7 @@ ul.social-box li a:hover {
 }
 
 .prgoress_indicator svg.progress-circle path {
-    stroke: #CEB888;
+    stroke: #FFCB05;
     stroke-width: 4;
     box-sizing: border-box;
     transition: all 200ms linear !important;
