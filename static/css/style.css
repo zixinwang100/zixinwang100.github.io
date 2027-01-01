@@ -2982,3 +2982,21 @@ li {
   background: #0c4ccc;
 }
 
+.site-identity {
+    line-height: 1.4;
+    white-space: nowrap;
+}
+
+.site-identity .site-name {
+    display: block;
+    font-size: clamp(16px, 1.5vw, 22px);
+    font-weight: 600;
+    color: #00274C;
+}
+
+.site-identity .site-position,
+.site-identity .site-university {
+    display: block;
+    font-size: clamp(11px, 1vw, 14px);
+    color: #00274C;
+}
