@@ -2982,6 +2982,7 @@ li {
   background: #0c4ccc;
 }
 
+/* Personal identity header */
 .site-identity {
     line-height: 1.4;
     white-space: nowrap;
@@ -3001,21 +3002,49 @@ li {
     color: #00274C;
 }
 
-@media screen and (min-width: 992px) {
-    #sticky-header .Design-Studio_menu > ul {
-        display: flex;
-        justify-content: flex-end;
-        gap: clamp(10px, 1.2vw, 25px);
-        white-space: nowrap;
-    }
+/* Responsive RISS header */
+#sticky-header .riss-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 20px;
+    min-height: 80px;
+}
 
-    #sticky-header .Design-Studio_menu > ul > li {
-        margin: 0 !important;
-    }
+/* RISS title */
+#sticky-header .riss-brand {
+    display: block;
+    flex-shrink: 0;
+    white-space: nowrap;
+    font-size: clamp(11px, 1.15vw, 22px);
+    font-weight: 500;
+    color: #00274C;
+    line-height: 1.4;
+}
 
-    #sticky-header .Design-Studio_menu > ul > li > a {
-        font-size: clamp(12px, 1vw, 16px);
-        padding-left: 0;
-        padding-right: 0;
-    }
+/* Responsive navigation menu */
+#sticky-header .riss-nav > ul {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(6px, 1vw, 20px);
+    margin: 0 !important;
+    padding: 0 !important;
+    white-space: nowrap;
+}
+
+/* Navigation items */
+#sticky-header .riss-nav > ul > li {
+    flex-shrink: 0;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Navigation links */
+#sticky-header .riss-nav > ul > li > a {
+    font-size: clamp(11px, 1vw, 16px) !important;
+    padding: 0 !important;
+    white-space: nowrap;
 }
