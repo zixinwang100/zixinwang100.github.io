@@ -3000,3 +3000,22 @@ li {
     font-size: clamp(11px, 1vw, 14px);
     color: #00274C;
 }
+
+@media screen and (min-width: 992px) {
+    #sticky-header .Design-Studio_menu > ul {
+        display: flex;
+        justify-content: flex-end;
+        gap: clamp(10px, 1.2vw, 25px);
+        white-space: nowrap;
+    }
+
+    #sticky-header .Design-Studio_menu > ul > li {
+        margin: 0 !important;
+    }
+
+    #sticky-header .Design-Studio_menu > ul > li > a {
+        font-size: clamp(12px, 1vw, 16px);
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
