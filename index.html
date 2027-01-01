@@ -37,85 +37,43 @@
 
 	<link rel="stylesheet" href="static/css/progresscircle.css">
 
-
 	<script src="static/js/modernizr-3.5.0.min.js"></script>
 	<link href="static/css/clash-display.css" rel="stylesheet">
 	
 	<style>
-		
-		/* 当页面宽度大于1900px*/
-		@media screen and (min-width:1900px) {
-			#carouselExampleAutoplay{
-				width: 50%;
-				height: 500px;
-				margin: 0 auto;
-			}
-			 
-		}
-		
-		/* 当页面宽度大于1200px小于1900px*/
-		@media screen and (min-width:1200px) and (max-width:1900px) {
-			#carouselExampleAutoplay{
-				width: 60%;
-				height: 500px;
-				margin: 0 auto;
-			}
-			 
-		}
+    	#carouselExampleAutoplay {
+        	position: relative;
+        	width: 90%;
+        	max-width: 1100px;
+        	aspect-ratio: 2 / 1;
+        	height: auto;
+        	margin: 0 auto;
+    	}
 
+    	#carouselExampleAutoplay .carousel-inner {
+        	position: absolute;
+        	inset: 0;
+        	width: 100%;
+        	height: 100%;
+    	}
 
-		/* 当页面宽度大于960px小于1200px */
-		@media screen and (min-width:960px) and (max-width:1200px) {
+    	#carouselExampleAutoplay .carousel-item {
+        	width: 100%;
+        	height: 100%;
+    	}
 
-			#carouselExampleAutoplay{
-				width: 50%;
-				height: 500px;
-				margin: 0 auto;
-			}
-		 
-		}
-
-		/* 当页面宽度大于600px小于960px */
-		@media screen and (min-width:600px) and (max-width:960px) {
-
-			#carouselExampleAutoplay{
-				width: 80%;
-				height: 500px;
-				margin: 0 auto;
-			}
-			 
-		}
-
-
-		/* 当页面宽度大于300px小于600px */
-		@media screen and (min-width:300px) and (max-width:600px) {
-
-			#carouselExampleAutoplay{
-				width: 100%;
-				height: 300px;
-				margin: 0 auto;
-			}
-			 
-		}
-
-
-		/* 当页面宽度小于300px*/
-		@media screen and (max-width:300px) {
-
-			#carouselExampleAutoplay{
-				width: 80%;
-				height: 200px;
-				margin: 0 auto;
-			}
-			 
-		}
+    	#carouselExampleAutoplay .carousel-item img {
+        	display: block;
+        	width: 100% !important;
+        	height: 100% !important;
+        	object-fit: contain;
+        	margin: 0 auto !important;
+    	}
 	</style>
-
 
 </head>
 
 <body>
-
 
 <!--
 	<div class="loader_bg">
@@ -142,8 +100,6 @@
 		</div>
 	</div>
 -->
-
-
 
 	<!-- <div class="xs-sidebar-group info-group">
 		
@@ -195,7 +151,6 @@
 		</div>
 	</div> -->
 
-
 	<div id="sticky-header" class="Design-Studio_nav_manu">
 		<div class="container">
 			<div class="row align-items-center">
@@ -229,7 +184,6 @@
 		</div>
 	</div>
 
-
 	<div class="mobile-menu-area sticky d-sm-block d-md-block d-lg-none">
         <div class="mobile-menu">
 			<a class="mobile-logo" href="index.html"
@@ -259,35 +213,55 @@
         </div>
     </div>
 	
-	<!-- 轮播图 -->
-	<div id="carouselExampleAutoplay" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
-		<!-- 轮播图项目 -->
-		<div class="carousel-inner" style="width: 100%;height: 100%;">
-			<div class="carousel-item active" style="width: 100%;height: 100%;">
-				<img src="./static/image/physcis_informed_1.png" class="d-block w-100" alt="Slide 1" style="width: 100%;height: 100%;">
-			</div>
-			<div class="carousel-item" style="width: 100%;height: 100%;">
-				<img src="./static/image/TST_Framework_Overview_2.jpg" class="row" alt="Slide 2" style="width: 90%;height: 80%;margin: 0 auto; margin-top: 60px;">
-			</div>
-			<div class="carousel-item" style="width: 100%;height: 100%;">
-				<img src="./static/image/structural_anomaly.png" class="row" alt="Slide 3" style="width: 60%;height: 100%;margin: 0 auto;">
-			</div>
-			<div class="carousel-item" style="width: 100%;height: 100%;">
-				<img src="./static/image/sensor_anomaly.png" class="row" alt="Slide 4" style="width: 90%;height: 100%;margin: 0 auto;">
-			</div>
-		</div>
+	<div id="carouselExampleAutoplay"
+     	class="carousel slide"
+     	data-bs-ride="carousel"
+     	data-bs-interval="2000">
 
-		<!-- 轮播图控制按钮 -->
-		<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplay"
-			style="background: #ccc;" data-bs-slide="prev">
-			<span class="carousel-control-prev-icon" aria-hidden="true"></span>
-			<span class="visually-hidden">Previous</span>
-		</button>
-		<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplay"
-			data-bs-slide="next" style="background: #ccc;">
-			<span class="carousel-control-next-icon" aria-hidden="true"></span>
-			<span class="visually-hidden">Next</span>
-		</button>
+    	<div class="carousel-inner">
+
+        	<div class="carousel-item active">
+            	<img src="./static/image/physcis_informed_1.png"
+                 	alt="Physics-informed machine learning">
+        	</div>
+
+        	<div class="carousel-item">
+            	<img src="./static/image/TST_Framework_Overview_2.jpg"
+                 	alt="Time-series transformer framework">
+        	</div>
+
+        	<div class="carousel-item">
+            	<img src="./static/image/structural_anomaly.png"
+                 	alt="Structural anomaly detection">
+        	</div>
+
+        	<div class="carousel-item">
+            	<img src="./static/image/sensor_anomaly.png"
+                 	alt="Sensor anomaly detection">
+        	</div>
+
+    	</div>
+
+    	<button class="carousel-control-prev"
+            	type="button"
+            	data-bs-target="#carouselExampleAutoplay"
+            	data-bs-slide="prev"
+            	style="background: #ccc;">
+        	<span class="carousel-control-prev-icon"
+              	aria-hidden="true"></span>
+        	<span class="visually-hidden">Previous</span>
+    	</button>
+
+    	<button class="carousel-control-next"
+            	type="button"
+            	data-bs-target="#carouselExampleAutoplay"
+            	data-bs-slide="next"
+            	style="background: #ccc;">
+        	<span class="carousel-control-next-icon"
+              	aria-hidden="true"></span>
+        	<span class="visually-hidden">Next</span>
+    	</button>
+
 	</div>
 
 <!--
